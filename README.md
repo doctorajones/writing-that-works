@@ -39,3 +39,8 @@ Amanda L. Jones, PhD, is a technical writer, editor, researcher, and former univ
 This guide is an independent professional portfolio project and a living resource for technical communication.
 
 All examples are illustrative and contain no proprietary employer documentation.
+
+## Read the Guide
+
+[View or download Writing That Works (PDF)](./Writing-That-Works.pdf)
+

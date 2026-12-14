@@ -17,3 +17,8 @@
 - [Conclusion: Clarity Is a Technical Skill](10-conclusion.md)
 
 [Back to project](../README.md)
+## Read the Guide
+
+- [Read the online Markdown edition](./guide/README.md)
+- [View or download the PDF edition](./Writing-That-Works.pdf)
+- [View the project changelog](./CHANGELOG.md)

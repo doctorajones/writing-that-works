@@ -1,44 +1,19 @@
 # Writing That Works
 
-### A Practical Guide to Technical Editing for Non-Writers
+![Guide cover](../assets/cover.png)
 
-**By Amanda L. Jones, PhD**
+## Table of contents
 
-Technical expertise does not automatically translate into effective technical communication.
+- [Introduction: Bridging Gaps Between Technical Expertise and Effective Communication](00-introduction.md)
+- [1. Structure: Develop a Logical Framework](01-structure.md)
+- [2. Cohesion and Coherence: Make the Logic Visible](02-cohesion-and-coherence.md)
+- [3. Concision: Remove Words, Not Meaning](03-concision.md)
+- [4. Sentence Construction: Make Every Sentence Work](04-sentence-construction.md)
+- [5. Active and Passive Voice: Choose the Right Focus](05-active-and-passive-voice.md)
+- [6. Precision and Technical Accuracy: Say Exactly What You Mean](06-precision-and-accuracy.md)
+- [7. Technical Specifications and Design Documents: Make Requirements Verifiable](07-specifications-and-design-documents.md)
+- [8. AI-Assisted Technical Writing: Fluency Is Not Accuracy](08-ai-assisted-writing.md)
+- [9. The Final Edit: Evaluate Before You Publish](09-final-edit.md)
+- [Conclusion: Clarity Is a Technical Skill](10-conclusion.md)
 
-Writing That Works is a practical technical communication guide designed for scientists, engineers, subject matter experts, and other technical professionals whose primary responsibilities are not writing, but whose work depends on communicating complex information accurately and effectively.
-
-## Objectives
-
-This guide helps technical professionals:
-
-- Structure information logically.
-- Improve cohesion and coherence.
-- Write clearly and concisely.
-- Preserve technical accuracy during editing.
-- Identify ambiguity and incomplete explanations.
-- Critically evaluate AI-generated technical content.
-- Develop consistent and maintainable documentation.
-
-## Intended Audience
-
-Scientists, engineers, technical writers, editors, subject matter experts, and teams developing technical documentation with or without AI assistance.
-
-## Editorial Philosophy
-
-Effective technical editing extends beyond grammatical correctness. It requires evaluating information from the reader's perspective, identifying gaps in logic and explanation, and ensuring that clarity never comes at the expense of technical accuracy.
-
-## About the Author
-
-Amanda L. Jones, PhD, is a technical writer, editor, researcher, and former university writing instructor with more than a decade of professional technical documentation experience across engineering, manufacturing, medical devices, and life sciences.
-
-## Project Status
-
-This guide is an independent professional portfolio project and a living resource for technical communication.
-
-All examples are illustrative and contain no proprietary employer documentation.
-
-## Read the Guide
-
-[View or download Writing That Works (PDF)](./Writing-That-Works.pdf)
-
+[Back to project](../README.md)

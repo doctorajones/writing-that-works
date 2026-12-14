@@ -1,5 +1,3 @@
-# writing-that-works
-A practical guide to clear, precise, and effective technical communication for scientists, engineers, and technical professionals.
 # Writing That Works
 
 ### A Practical Guide to Technical Editing for Non-Writers
